@@ -160,8 +160,7 @@ jobs:
 ---
 
 ## Security Notes
-
-⚠️ **Critical for Government Projects:**
+⚠️
 
 1. Never commit credentials — use environment variables
 2. Use dedicated test accounts only
@@ -177,7 +176,6 @@ jobs:
 | 1 | Set up Maven project, document RBAC matrix |
 | 2-3 | Implement auth + RBAC test suites |
 | 4 | Integrate with CI/CD pipeline |
-| 5+ | Onboard compliance platform (Vanta/Drata) |
 
 ---
 
