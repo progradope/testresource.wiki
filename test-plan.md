@@ -84,7 +84,7 @@ SOC 2 | CC6.1, CC6.2, CC6.3 (Logical Access Controls) | Proof that access is res
 </ol>
 <p>This approach is:</p>
 <ul>
-<li>Native to your Java/Spring/Vaadin stack</li>
+<li>Native to Java/Spring/Vaadin stack</li>
 <li>Fast (no browser required for most tests)</li>
 <li>Well-documented and maintained</li>
 <li>Produces audit-ready evidence</li>
