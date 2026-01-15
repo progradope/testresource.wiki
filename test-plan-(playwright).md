@@ -14,7 +14,6 @@ Implement a robust automation testing framework for the Columbus Drone Applicati
 | **Build Tool** | Maven | Dependency management and build |
 | **CI/CD** | GitHub Actions | Automated test pipeline |
 | **Compliance Platform** | Vanta / Drata | Continuous compliance monitoring |
-
 ---
 
 ## Tech Stack Summary
@@ -101,9 +100,7 @@ cd columbus-automation-tests
 mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="install"
 
 # 3. Configure environment
-export BASE_URL=https://your-app.gov
-export ADMIN_USER=admin@test.gov
-export ADMIN_PASS=secure_password
+
 
 # 4. Run all tests
 mvn test
@@ -149,6 +146,7 @@ jobs:
 | JUnit XML | `target/surefire-reports/` | CI/CD and compliance tools |
 | Playwright Traces | `target/playwright-traces/` | Visual audit evidence |
 | Screenshots | `target/screenshots/` | Failure documentation |
+(under review by @progradope part of further research)
 
 ### FedRAMP/SOC 2 Requirements Met
 
