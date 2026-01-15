@@ -115,12 +115,12 @@ Establish automated testing for FedRAMP and SOC 2 compliance, focusing on authen
 
 | Phase | Activities | Duration | Owner |
 |-------|-----------|----------|-------|
-| **1. Setup** | Install tools, configure environment, create project structure | 1 week | Lead QA |
-| **2. Framework** | Develop page objects, base test class, utilities | 1 week | Lead QA |
-| **3. Auth Tests** | Develop authentication tests (login, logout, session) | 2 weeks | QA Team |
-| **4. RBAC Tests** | Develop role-based access control tests | 1 week | QA Team |
-| **5. API Tests** | REST Assured tests for authentication endpoints | 1 week | Lead QA |
-| **6. Integration** | CI/CD pipeline, reporting, documentation | 2 weeks | Lead + DevOps |
+| **1. Setup** | Install tools, configure environment, create project structure | 1 week 
+| **2. Framework** | Develop page objects, base test class, utilities | 1 week 
+| **3. Auth Tests** | Develop authentication tests (login, logout, session) | 2 weeks 
+| **4. RBAC Tests** | Develop role-based access control tests | 1 week 
+| **5. API Tests** | REST Assured tests for authentication endpoints | 1 week 
+| **6. Integration** | CI/CD pipeline, reporting, documentation | 2 weeks | QA + DevOps |
 
 **Total Duration:** 6-8 weeks
 
